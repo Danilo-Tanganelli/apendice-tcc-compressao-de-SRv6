@@ -6,7 +6,7 @@ Material complementar do Trabalho de Conclusão de Curso apresentado à Faculdad
 
 O trabalho mede o *overhead* do SRv6 e o efeito da compressão de SIDs (C-SID, RFC 9800) em roteadores Huawei NetEngine 8000 com VRP V800R025C10SPC500, emulados no eNSP Pro. Duas SRv6 TE Policies operam ao mesmo tempo, uma em cada plano do núcleo: REPLACE-C-SID de 32 bits no plano superior e NEXT&REPLACE-C-SID de 16 bits no plano inferior. O tráfego é direcionado a cada plano pelo campo DSCP, e o retorno é simétrico.
 
-![Topologia do cenário 3](topologia/topologia.png)
+![Topologia do cenário 3](topologia/topologia.jpeg)
 
 ## Resultados principais
 
